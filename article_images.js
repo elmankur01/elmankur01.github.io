@@ -388,6 +388,8 @@ const IMAGES = {
     239: { url: "/images/auto/art-239.jpg", alt: "Новый Ferrari 296 Challenge Stradale — гоночный автомобиль мощностью 670 л.с., на котором можно ездить домой", credit: "Фото: ermell, CC BY-SA 4.0" }
 ,
     240: { url: "/images/auto/art-240.jpg", alt: "В этом массивном кемпере-внедорожнике есть стиральная машина. и две кухни", credit: "Фото: Retired electrician, CC0" }
+,
+    241: { url: "/images/auto/art-241.jpg", alt: "McLaren подает в суд на Гордона Мюррея из-за копирования дизайна автомобилей", credit: "Фото: Retired electrician, CC0" }
 
 };
 
@@ -795,6 +797,8 @@ const SLUGS = {
     239: "novyy-ferrari-296-challenge-stradale-gonochnyy-avtomobil-moshchnost-yu-670-l-s-n"
 ,
     240: "v-etom-massivnom-kempere-vnedorozhnike-est-stiral-naya-mashina-i-dve-kukhni"
+,
+    241: "mclaren-podaet-v-sud-na-gordona-myurreya-iz-za-kopirovaniya-dizayna-avtomobiley"
 
 };
 
