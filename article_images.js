@@ -390,6 +390,8 @@ const IMAGES = {
     240: { url: "/images/auto/art-240.jpg", alt: "В этом массивном кемпере-внедорожнике есть стиральная машина. и две кухни", credit: "Фото: Retired electrician, CC0" }
 ,
     241: { url: "/images/auto/art-241.jpg", alt: "McLaren подает в суд на Гордона Мюррея из-за копирования дизайна автомобилей", credit: "Фото: Retired electrician, CC0" }
+,
+    242: { url: "/images/auto/art-242.jpg", alt: "Bentley придает Continental GT средиземноморский облик", credit: "Фото: DeFacto, CC BY-SA 4.0" }
 
 };
 
@@ -799,6 +801,8 @@ const SLUGS = {
     240: "v-etom-massivnom-kempere-vnedorozhnike-est-stiral-naya-mashina-i-dve-kukhni"
 ,
     241: "mclaren-podaet-v-sud-na-gordona-myurreya-iz-za-kopirovaniya-dizayna-avtomobiley"
+,
+    242: "bentley-pridaet-continental-gt-sredizemnomorskiy-oblik"
 
 };
 
