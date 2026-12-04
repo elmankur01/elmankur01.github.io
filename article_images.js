@@ -392,6 +392,8 @@ const IMAGES = {
     241: { url: "/images/auto/art-241.jpg", alt: "McLaren подает в суд на Гордона Мюррея из-за копирования дизайна автомобилей", credit: "Фото: Retired electrician, CC0" }
 ,
     242: { url: "/images/auto/art-242.jpg", alt: "Bentley придает Continental GT средиземноморский облик", credit: "Фото: DeFacto, CC BY-SA 4.0" }
+,
+    243: { url: "/images/auto/art-243.jpg", alt: "Kia Seltos 2027 года стоит менее 30 000 долларов и расходует 43 мили на галлон", credit: "Фото: Alexander Migl, CC BY-SA 4.0" }
 
 };
 
@@ -803,6 +805,8 @@ const SLUGS = {
     241: "mclaren-podaet-v-sud-na-gordona-myurreya-iz-za-kopirovaniya-dizayna-avtomobiley"
 ,
     242: "bentley-pridaet-continental-gt-sredizemnomorskiy-oblik"
+,
+    243: "kia-seltos-2027-goda-stoit-menee-30-000-dollarov-i-raskhoduet-43-mili-na-gallon"
 
 };
 
