@@ -394,6 +394,8 @@ const IMAGES = {
     242: { url: "/images/auto/art-242.jpg", alt: "Bentley придает Continental GT средиземноморский облик", credit: "Фото: DeFacto, CC BY-SA 4.0" }
 ,
     243: { url: "/images/auto/art-243.jpg", alt: "Kia Seltos 2027 года стоит менее 30 000 долларов и расходует 43 мили на галлон", credit: "Фото: Alexander Migl, CC BY-SA 4.0" }
+,
+    244: { url: "/images/auto/art-244.jpg", alt: "Он сломал двигатель Mercedes мощностью 375 л.с. Затем он обнаружил странную ошибку", credit: "Фото: Chris1287, Public domain" }
 
 };
 
@@ -807,6 +809,8 @@ const SLUGS = {
     242: "bentley-pridaet-continental-gt-sredizemnomorskiy-oblik"
 ,
     243: "kia-seltos-2027-goda-stoit-menee-30-000-dollarov-i-raskhoduet-43-mili-na-gallon"
+,
+    244: "on-slomal-dvigatel-mercedes-moshchnost-yu-375-l-s-zatem-on-obnaruzhil-strannuyu-"
 
 };
 
