@@ -396,6 +396,8 @@ const IMAGES = {
     243: { url: "/images/auto/art-243.jpg", alt: "Kia Seltos 2027 года стоит менее 30 000 долларов и расходует 43 мили на галлон", credit: "Фото: Alexander Migl, CC BY-SA 4.0" }
 ,
     244: { url: "/images/auto/art-244.jpg", alt: "Он сломал двигатель Mercedes мощностью 375 л.с. Затем он обнаружил странную ошибку", credit: "Фото: Chris1287, Public domain" }
+,
+    245: { url: "/images/auto/art-245.jpg", alt: "Вот наш первый взгляд на новый седан Nissan Skyline", credit: "Фото: Matti Blume, CC BY-SA 4.0" }
 
 };
 
@@ -811,6 +813,8 @@ const SLUGS = {
     243: "kia-seltos-2027-goda-stoit-menee-30-000-dollarov-i-raskhoduet-43-mili-na-gallon"
 ,
     244: "on-slomal-dvigatel-mercedes-moshchnost-yu-375-l-s-zatem-on-obnaruzhil-strannuyu-"
+,
+    245: "vot-nash-pervyy-vzglyad-na-novyy-sedan-nissan-skyline"
 
 };
 
