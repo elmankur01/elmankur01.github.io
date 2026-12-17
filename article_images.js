@@ -398,6 +398,8 @@ const IMAGES = {
     244: { url: "/images/auto/art-244.jpg", alt: "Он сломал двигатель Mercedes мощностью 375 л.с. Затем он обнаружил странную ошибку", credit: "Фото: Chris1287, Public domain" }
 ,
     245: { url: "/images/auto/art-245.jpg", alt: "Вот наш первый взгляд на новый седан Nissan Skyline", credit: "Фото: Matti Blume, CC BY-SA 4.0" }
+,
+    246: { url: "/images/auto/art-246.jpg", alt: "Porsche превращает 911 GT3 Cup в раллийный автомобиль с 75 модификациями", credit: "Фото: Shixart1985, CC BY 2.0" }
 
 };
 
@@ -815,6 +817,8 @@ const SLUGS = {
     244: "on-slomal-dvigatel-mercedes-moshchnost-yu-375-l-s-zatem-on-obnaruzhil-strannuyu-"
 ,
     245: "vot-nash-pervyy-vzglyad-na-novyy-sedan-nissan-skyline"
+,
+    246: "porsche-prevrashchaet-911-gt3-cup-v-ralliynyy-avtomobil-s-75-modifikatsiyami"
 
 };
 
