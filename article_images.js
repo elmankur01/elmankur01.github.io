@@ -400,6 +400,8 @@ const IMAGES = {
     245: { url: "/images/auto/art-245.jpg", alt: "Вот наш первый взгляд на новый седан Nissan Skyline", credit: "Фото: Matti Blume, CC BY-SA 4.0" }
 ,
     246: { url: "/images/auto/art-246.jpg", alt: "Porsche превращает 911 GT3 Cup в раллийный автомобиль с 75 модификациями", credit: "Фото: Shixart1985, CC BY 2.0" }
+,
+    247: { url: "/images/auto/art-247.jpg", alt: "Подделка одометра — проблема для американских водителей на 6 миллиардов долларов", credit: "Фото: Retired electrician, CC0" }
 
 };
 
@@ -819,6 +821,8 @@ const SLUGS = {
     245: "vot-nash-pervyy-vzglyad-na-novyy-sedan-nissan-skyline"
 ,
     246: "porsche-prevrashchaet-911-gt3-cup-v-ralliynyy-avtomobil-s-75-modifikatsiyami"
+,
+    247: "poddelka-odometra-problema-dlya-amerikanskikh-voditeley-na-6-milliardov-dollarov"
 
 };
 
