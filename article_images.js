@@ -402,6 +402,8 @@ const IMAGES = {
     246: { url: "/images/auto/art-246.jpg", alt: "Porsche превращает 911 GT3 Cup в раллийный автомобиль с 75 модификациями", credit: "Фото: Shixart1985, CC BY 2.0" }
 ,
     247: { url: "/images/auto/art-247.jpg", alt: "Подделка одометра — проблема для американских водителей на 6 миллиардов долларов", credit: "Фото: Retired electrician, CC0" }
+,
+    248: { url: "/images/auto/art-248.jpg", alt: "Bugatti нашла хитрый способ скрыть всю аудиосистему турбийона", credit: "Фото: I would appreciate being notified if you use my work outside, CC BY-SA 3.0" }
 
 };
 
@@ -823,6 +825,8 @@ const SLUGS = {
     246: "porsche-prevrashchaet-911-gt3-cup-v-ralliynyy-avtomobil-s-75-modifikatsiyami"
 ,
     247: "poddelka-odometra-problema-dlya-amerikanskikh-voditeley-na-6-milliardov-dollarov"
+,
+    248: "bugatti-nashla-khitryy-sposob-skryt-vsyu-audiosistemu-turbiyona"
 
 };
 
