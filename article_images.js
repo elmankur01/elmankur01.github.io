@@ -404,6 +404,8 @@ const IMAGES = {
     247: { url: "/images/auto/art-247.jpg", alt: "Подделка одометра — проблема для американских водителей на 6 миллиардов долларов", credit: "Фото: Retired electrician, CC0" }
 ,
     248: { url: "/images/auto/art-248.jpg", alt: "Bugatti нашла хитрый способ скрыть всю аудиосистему турбийона", credit: "Фото: I would appreciate being notified if you use my work outside, CC BY-SA 3.0" }
+,
+    249: { url: "/images/auto/art-249.jpg", alt: "Что, если Ford создаст электромобиль с максимальной производительностью? Встречайте Mach-E GTD", credit: "Фото: Syced, CC0" }
 
 };
 
@@ -827,6 +829,8 @@ const SLUGS = {
     247: "poddelka-odometra-problema-dlya-amerikanskikh-voditeley-na-6-milliardov-dollarov"
 ,
     248: "bugatti-nashla-khitryy-sposob-skryt-vsyu-audiosistemu-turbiyona"
+,
+    249: "chto-esli-ford-sozdast-elektromobil-s-maksimal-noy-proizvoditel-nost-yu-vstrecha"
 
 };
 
