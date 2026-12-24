@@ -406,6 +406,8 @@ const IMAGES = {
     248: { url: "/images/auto/art-248.jpg", alt: "Bugatti нашла хитрый способ скрыть всю аудиосистему турбийона", credit: "Фото: I would appreciate being notified if you use my work outside, CC BY-SA 3.0" }
 ,
     249: { url: "/images/auto/art-249.jpg", alt: "Что, если Ford создаст электромобиль с максимальной производительностью? Встречайте Mach-E GTD", credit: "Фото: Syced, CC0" }
+,
+    250: { url: "/images/auto/art-250.jpg", alt: "Honda прекращает 25-летнее партнерство с GM после смерти Пролога", credit: "Фото: René Cortin, CC BY-SA 4.0" }
 
 };
 
@@ -831,6 +833,8 @@ const SLUGS = {
     248: "bugatti-nashla-khitryy-sposob-skryt-vsyu-audiosistemu-turbiyona"
 ,
     249: "chto-esli-ford-sozdast-elektromobil-s-maksimal-noy-proizvoditel-nost-yu-vstrecha"
+,
+    250: "honda-prekrashchaet-25-letnee-partnerstvo-s-gm-posle-smerti-prologa"
 
 };
 
