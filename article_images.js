@@ -408,6 +408,8 @@ const IMAGES = {
     249: { url: "/images/auto/art-249.jpg", alt: "Что, если Ford создаст электромобиль с максимальной производительностью? Встречайте Mach-E GTD", credit: "Фото: Syced, CC0" }
 ,
     250: { url: "/images/auto/art-250.jpg", alt: "Honda прекращает 25-летнее партнерство с GM после смерти Пролога", credit: "Фото: René Cortin, CC BY-SA 4.0" }
+,
+    251: { url: "/images/auto/art-251.jpg", alt: "Lamborghini Murciélago: последнему из аналоговых суперкаров с двигателем V12 исполняется 25 лет", credit: "Фото: Hdbdp4, CC BY 4.0" }
 
 };
 
@@ -835,6 +837,8 @@ const SLUGS = {
     249: "chto-esli-ford-sozdast-elektromobil-s-maksimal-noy-proizvoditel-nost-yu-vstrecha"
 ,
     250: "honda-prekrashchaet-25-letnee-partnerstvo-s-gm-posle-smerti-prologa"
+,
+    251: "lamborghini-murci-lago-poslednemu-iz-analogovykh-superkarov-s-dvigatelem-v12-isp"
 
 };
 
