@@ -412,6 +412,8 @@ const IMAGES = {
     251: { url: "/images/auto/art-251.jpg", alt: "Lamborghini Murciélago: последнему из аналоговых суперкаров с двигателем V12 исполняется 25 лет", credit: "Фото: Hdbdp4, CC BY 4.0" }
 ,
     252: { url: "/images/auto/art-252.jpg", alt: "Этот Корвет 1981 года года простоял в гараже. Затем его вернули к жизни", credit: "Фото: Jernej Furman from Slovenia, CC BY 2.0" }
+,
+    253: { url: "/images/auto/art-253.jpg", alt: "Спешите, вы все еще можете купить новый Nissan Versa менее чем за 20 000 долларов.", credit: "Фото: Jernej Furman from Slovenia, CC BY 2.0" }
 
 };
 
@@ -843,6 +845,8 @@ const SLUGS = {
     251: "lamborghini-murci-lago-poslednemu-iz-analogovykh-superkarov-s-dvigatelem-v12-isp"
 ,
     252: "etot-korvet-1981-goda-goda-prostoyal-v-garazhe-zatem-ego-vernuli-k-zhizni"
+,
+    253: "speshite-vy-vse-eshche-mozhete-kupit-novyy-nissan-versa-menee-chem-za-20-000-dol"
 
 };
 
